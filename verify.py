@@ -27,7 +27,9 @@ def check(a):
 
 from urllib.request import urlopen
 W=R/'work';W.mkdir(exist_ok=True);(W/'rle').mkdir(exist_ok=True)
-BASE='https://thomasprellberg.github.io/ntil/'
+# Freeze both the board inputs and the pre-submission reference catalogue.
+REVISION='dc1d869f4a43aed2c3800d18600cd6993ffbba18'
+BASE=f'https://raw.githubusercontent.com/ThomasPrellberg/ntil/{REVISION}/docs/'
 def source(name,expected):
     p=W/name
     if not p.is_file():

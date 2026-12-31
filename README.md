@@ -15,7 +15,7 @@ This gives **3,435 points on both the 2026 and 2027 grids**. It is one configura
 
 ## Reproduce
 
-Use Python 3.10+ from the repository root. Original boards and the upstream catalogue are not redistributed. Fetch them from their authors or copy matching snapshots into `work/` (`catalogue.json` and `boards/<side>.rle`). The optional `--fetch` downloads only missing files from the public site and verifies their hashes. Nothing is submitted. If the live table has changed, verification stops on the digest mismatch; use the matching snapshot. Individual board checks do not need the full catalogue.
+Use Python 3.10+ from the repository root. Original boards and the upstream catalogue are not redistributed. Fetch them from their authors or copy matching snapshots into `work/` (`catalogue.json` and `boards/<side>.rle`). The optional `--fetch` downloads missing files from the [pinned pre-submission revision](https://github.com/ThomasPrellberg/ntil/tree/dc1d869f4a43aed2c3800d18600cd6993ffbba18/docs), not the changing live site. SHA-256 checks remain mandatory. Nothing is submitted. If you previously cached a different version, move that cache aside and run again. The [accepted 2026 board](https://github.com/ThomasPrellberg/ntil/issues/695) already benefits side 2027 in the live catalogue; these comparisons use the earlier snapshot. Individual board checks do not need the full catalogue.
 
 ```sh
 python -B verify.py --fetch --sample
